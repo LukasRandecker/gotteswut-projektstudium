@@ -1,7 +1,4 @@
-/* Data Structure for Subpages Content  
-portrait = 9:16 | landscape = 16:9 
-description elements can be empty arrays if not needed, new string = new paragraph
-You have to use .webp with images beacuase auto compress to .webp if builded even when u uplaod dif. file 
+/* Inhaltsformat der Unterseiten (portrait = 9:16, landscape = 16:9, leere Arrays erlaubt, jeder String ein Absatz), Bilder als .webp eintragen, weil der Build sie ohnehin nach .webp umwandelt.
 --------------------------------------------------------------------------------------------------------
   url_ending: [
     {

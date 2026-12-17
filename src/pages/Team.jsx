@@ -13,12 +13,10 @@ function TeamPage() {
       <Navbar />
       <div className="max-w-6xl mx-auto px-6 py-5 font-chelsea">
         
-        {/* Überschrift */}
         <h1 className="text-4xl md:text-5xl font-bold text-zinc-200 text-center mb-16 uppercase">
           Team 
         </h1>
 
-        {/* Team Bilder */}
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-20 ">
           <div className="rounded-2xl overflow-hidden shadow-xl border-2 border-zinc-500">
             <img
@@ -39,10 +37,8 @@ function TeamPage() {
           </div>
         </div>
 
-        {/* Team Mitglieder */}
         <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8">
           
-          {/* Professor */}
           <div className="bg-[#13131B]/80 border border-zinc-700 rounded-2xl p-6 text-center shadow-lg">
             <h2 className="text-xl font-semibold text-zinc-200 mb-1">
               Prof. Thomas Krach
@@ -52,7 +48,6 @@ function TeamPage() {
             </p>
           </div>
 
-          {/* Studierende */}
           <div className="bg-[#13131B]/80 border border-zinc-700 rounded-2xl p-6 text-center shadow-lg">
             <h2 className="text-lg font-semibold text-zinc-200 mb-1">
               Evi

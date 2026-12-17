@@ -11,7 +11,6 @@ import ContactPage from "./pages/Contact.jsx";
 import ErrorPage from "./pages/Error.jsx";
 import Documentation_Content from "./pages/Documentation_Content.jsx";
 
-// Router erstellen
 const router = createHashRouter([
   {
     path: "/",

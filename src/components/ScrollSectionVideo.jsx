@@ -3,22 +3,20 @@ import { Play, Pause, Volume, VolumeOff, RefreshCw } from "lucide-react";
 
 function ScrollSectionVideo({ videoSrc }) {
   const videoRef = useRef(null);
-  const [isPlaying, setIsPlaying] = useState(true); // Video läuft initial
-  const [isMuted, setIsMuted] = useState(true);     // Video startet stumm
-  const [hasScrolled, setHasScrolled] = useState(false); // Scroll-Interaktion
+  const [isPlaying, setIsPlaying] = useState(true);
+  const [isMuted, setIsMuted] = useState(true);
+  const [hasScrolled, setHasScrolled] = useState(false);
 
   useEffect(() => {
     const video = videoRef.current;
     if (!video) return;
 
-    // Intersection Observer: pausieren, wenn Video nicht sichtbar
     const observer = new IntersectionObserver(
       (entries) => {
         entries.forEach((entry) => {
           if (entry.isIntersecting) {
-            // Wenn der User schon gescrollt hat, Ton an
             video.muted = !hasScrolled;
-            setIsMuted(!hasScrolled); // Icon dynamisch setzen
+            setIsMuted(!hasScrolled);
             if (isPlaying) video.play().catch((e) => console.log(e));
           } else {
             video.pause();
@@ -30,12 +28,12 @@ function ScrollSectionVideo({ videoSrc }) {
 
     observer.observe(video);
 
-    // Scroll Event: erste echte User-Interaktion → Ton an
+    // Das erste Scrollen gilt als Nutzerinteraktion und schaltet den Ton ein.
     const handleScroll = () => {
       if (!video || hasScrolled) return;
 
-      video.muted = false; // Ton einschalten
-      setIsMuted(false);   // Icon aktualisieren
+      video.muted = false;
+      setIsMuted(false);
       if (isPlaying) video.play().catch((e) => console.log(e));
 
       setHasScrolled(true);
@@ -71,7 +69,7 @@ function ScrollSectionVideo({ videoSrc }) {
     const video = videoRef.current;
     if (!video) return;
 
-    video.currentTime = 0;  // Von Anfang abspielen
+    video.currentTime = 0;
     video.play().catch((e) => console.log(e));
     setIsPlaying(true);
   };

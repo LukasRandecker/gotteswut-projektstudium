@@ -6,7 +6,6 @@ function ErrorPage() {
       
       <Navbar />
 
-      {/* Zentrale Error Message */}
       <div className="h-[85vh] flex items-center justify-center px-6">
         <div className="text-center font-chelsea">
           <h1 className="text-7xl md:text-8xl font-extrabold text-zinc-200 mb-6">

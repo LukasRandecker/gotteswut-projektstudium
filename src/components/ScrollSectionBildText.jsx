@@ -8,7 +8,6 @@ function ScrollSectionBildText({ index, sectioncontent, direction }) {
         className={`grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-20 items-center max-w-7xl
           ${direction === "reverse" ? "lg:grid-flow-col-dense" : ""}`}
       >
-        {/* Bild */}
         <div
           className={`w-full lg:h-[60vh] sm:h-[30vh] md:h-[40vh] rounded-2xl overflow-hidden flex justify-center items-center 
             ${direction === "reverse" ? "order-2 lg:order-2" : "order-2 lg:order-1"}`}
@@ -21,7 +20,6 @@ function ScrollSectionBildText({ index, sectioncontent, direction }) {
           />
         </div>
 
-        {/* Text */}
         <div
           className={`${direction === "reverse" ? "order-1 lg:order-1" : "order-1 lg:order-2"}`}
         >

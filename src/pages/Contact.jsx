@@ -11,13 +11,11 @@ function ContactPage() {
       <Navbar />
         <div className="max-w-6xl mx-auto px-6 py-5 font-chelsea">
         
-        {/* Überschrift */}
         <h1 className="text-4xl md:text-5xl font-bold text-zinc-200 text-center mb-16 uppercase">
           Kontakt 
         </h1>
       <div className="flex flex-col-reverse md:flex-row items-center justify-center">
         
-        {/* Bild */}
         <div className='md:w-1/2 rounded-2xl overflow-hidden  mb-10 md:mb-0'>
           <img
             src={MapIMG}
@@ -27,11 +25,9 @@ function ContactPage() {
           />
         </div>
 
-        {/* Rechte Seite – Kontakt Infos */}
         <div className="md:w-1/2 flex items-center justify-center px-6 ">
           <div className="bg-[#13131B]/80 border border-zinc-700 rounded-2xl p-10 shadow-xl max-w-md w-full mb-10 md:mb-0 ">
             
-            {/* Projekt Mail */}
             <div className="mb-10 text-center">
               <h2 className="text-xl font-semibold text-zinc-200 mb-2">
                 Kontakt
@@ -44,7 +40,6 @@ function ContactPage() {
                 </p>
             </div>
 
-            {/* Hochschule */}
             <div className="text-center">
               <h2 className="text-xl font-semibold text-zinc-200 mb-2">
                 Hochschule Furtwangen

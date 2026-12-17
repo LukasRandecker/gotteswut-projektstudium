@@ -1,4 +1,4 @@
-/* Data Structure for Summaryelements on Docu Page | same "link" like "url_ending" in Subpages_content.js
+/* Format der Zusammenfassungen auf der Doku-Seite, wobei "link" dem "url_ending" aus Subpages_content.js entspricht.
 --------------------------------------------------------------------------------------------------------
    {
         icon: "",

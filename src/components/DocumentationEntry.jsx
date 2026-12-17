@@ -4,12 +4,10 @@ function DocumentationEntry({ content }) {
   const { title, subtitle, description, media } = content;
   const [currentIndex, setCurrentIndex] = useState(0);
 
-  // Vorheriger Slide
   const prevSlide = () => {
     setCurrentIndex((prev) => (prev === 0 ? media.length - 1 : prev - 1));
   };
 
-  // Nächster Slide
   const nextSlide = () => {
     setCurrentIndex((prev) => (prev === media.length - 1 ? 0 : prev + 1));
   };
@@ -47,7 +45,6 @@ const mediaCount = Math.min(media.length, 6);
   return (
     <section className="w-full lg:pt-20 px-6">
       <div>
-        {/* Media Grid für Desktop */}
         <div className="sm:hidden md:hidden lg:flex max-w-[75vw] mx-auto flex-wrap justify-center gap-8 mb-12">
   {media.map((item, index) => {
     const isPortrait = item.aspect === "portrait";
@@ -87,9 +84,7 @@ const mediaCount = Math.min(media.length, 6);
 </div>
 
 
-        {/* Eigenes Slider-Element für Mobile/Tablet */}
         <div className="lg:hidden max-w-[90vw] mx-auto mb-12 relative">
-          {/* Aktuelles Bild */}
           {media.length > 0 && (
             <div className="rounded-md overflow-hidden bg-transparent flex justify-center border border-zinc-700">
               {media[currentIndex].type === "image" && (
@@ -122,7 +117,6 @@ const mediaCount = Math.min(media.length, 6);
             </div>
           )}
 
-          {/* Navigation Buttons */}
           {media.length > 1 && (
             <>
               <button
@@ -140,7 +134,6 @@ const mediaCount = Math.min(media.length, 6);
             </>
           )}
 
-          {/* Pagination Punkte */}
           <div className="flex justify-center mt-2 gap-2">
             {media.map((_, idx) => (
               <div
@@ -153,7 +146,6 @@ const mediaCount = Math.min(media.length, 6);
           </div>
         </div>
 
-        {/* Text Content */}
         <div className="text-center max-w-5xl mx-auto pb-10 font-krub">
           <h2 className="text-3xl md:text-4xl font-semibold text-zinc-200 mb-2 font-chelsea">
             {title}
